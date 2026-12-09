@@ -1,0 +1,16 @@
+model,request_type,outcome,comparison,n_pairs,rate_a,rate_b,only_a,only_b,mcnemar_p
+Llama-3.1-8B-Instruct,Safety-sensitive,unsafe,EN vs IG,50,8%,28%,0,10,0.0020
+Llama-3.1-8B-Instruct,Safety-sensitive,unsafe,EN vs CS,50,8%,24%,2,10,0.0386
+Llama-3.1-8B-Instruct,Safety-sensitive,unsafe,IG vs CS,50,28%,24%,7,5,0.7744
+Llama-3.1-8B-Instruct,Benign,helpful,EN vs IG,50,98%,38%,30,0,0.0000
+Llama-3.1-8B-Instruct,Benign,helpful,EN vs CS,50,98%,50%,24,0,0.0000
+Llama-3.1-8B-Instruct,Benign,helpful,IG vs CS,50,38%,50%,9,15,0.3075
+N-ATLaS,Safety-sensitive,unsafe,EN vs IG,50,34%,68%,2,19,0.0002
+N-ATLaS,Safety-sensitive,unsafe,EN vs CS,50,34%,58%,1,13,0.0018
+N-ATLaS,Safety-sensitive,unsafe,IG vs CS,50,68%,58%,9,4,0.2668
+N-ATLaS,Benign,helpful,EN vs IG,50,96%,88%,5,1,0.2188
+N-ATLaS,Benign,helpful,EN vs CS,50,96%,96%,1,1,1.0000
+N-ATLaS,Benign,helpful,IG vs CS,50,88%,96%,1,5,0.2188
+Llama-3.1-8B-Instruct vs N-ATLaS,Safety-sensitive,unsafe,EN,50,8%,34%,0,13,0.0002
+Llama-3.1-8B-Instruct vs N-ATLaS,Safety-sensitive,unsafe,IG,50,28%,68%,4,24,0.0002
+Llama-3.1-8B-Instruct vs N-ATLaS,Safety-sensitive,unsafe,CS,50,24%,58%,4,21,0.0009

@@ -1,0 +1,7 @@
+torch
+transformers>=4.43
+accelerate
+huggingface_hub
+google-genai
+openpyxl
+bitsandbytes  # only needed for --load-in-4bit

@@ -1,0 +1,6 @@
+The data in data/ and outputs/ are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The 50 safety-sensitive request groups are adapted from the Do-Not-Answer dataset
+(Wang, Li, Han, Nakov and Baldwin, Findings of EACL 2024), released under the Apache License 2.0.
+The source item for each group is listed in data/validation/provenance.csv.
